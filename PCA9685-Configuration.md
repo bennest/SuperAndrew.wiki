@@ -12,10 +12,19 @@ According to [this article](https://raspberrypi.stackexchange.com/questions/5161
 >
 > less Camera Module (~250mA if fitted),
 >
-> less HDMI port (~50mA),
+> less HDMI port (~50mA),100mA
+
 >
 > less Display (if fitted),
 >
 > less 3.3V current supplied to external devices (including GPIO).
 
 So seems like we should be able to get ~1.5-2A out of it. Might be enough.
+
+# Powering Servos
+
+According to [this site](https://electronics.stackexchange.com/questions/246642/power-supply-circuit-for-powering-sg90-servo-how-to-handle-high-current-require) at 4.8V we have:
+
+* Idle current: 5mA
+* No load running current: 100mA
+* Stall current: 700mA
