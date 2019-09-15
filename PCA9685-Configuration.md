@@ -1,8 +1,8 @@
-# Power PCA9685
+# Powering PCA9685
 
 According to [this article](https://raspberrypi.stackexchange.com/questions/51615/raspberry-pi-power-limitations) the Raspberry Pi 3 can supply this much current through the 5V pin:
 
-`There is no simple answer to this. You can roughly calculate;
+`There is no simple answer to this. You can roughly calculate;`
 
 min of polyfuse rating (2.5A for PI3) and power supply rating,
 
