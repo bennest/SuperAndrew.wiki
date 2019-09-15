@@ -28,3 +28,5 @@ According to [this site](https://electronics.stackexchange.com/questions/246642/
 * Idle current: 5mA
 * No load running current: 100mA
 * Stall current: 700mA
+
+So it seems like we _might_ be ok to run all the servos at the same time, if their _average_ current is 150-200mA. Let's give it a shot.
