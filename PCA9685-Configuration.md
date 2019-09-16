@@ -19,7 +19,7 @@ According to [this article](https://raspberrypi.stackexchange.com/questions/5161
 >
 > less 3.3V current supplied to external devices (including GPIO).
 
-So seems like we should be able to get ~1.5-2A out of it. Might be enough.
+So seems like we should be able to get ~1.5A out of it. Might be enough.
 
 # Powering Servos
 
